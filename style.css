@@ -1,0 +1,336 @@
+/* Gaya Umum */
+:root {
+    --primary-color: #ff91a4; /* Merah jambu cerah */
+    --secondary-color: #6a008a; /* Ungu gelap */
+    --accent-color: #ffc93c; /* Kuning terang */
+    --text-color: #333;
+    --light-text-color: #f4f4f4;
+    --background-light: #fefefe;
+    --background-dark: #6a008a;
+    --card-background: #ffffff;
+    --border-radius: 8px;
+    --shadow-light: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-light);
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Pacifico', cursive;
+    color: var(--secondary-color);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 { font-size: 3em; }
+h2 { font-size: 2.5em; }
+h3 { font-size: 2em; }
+
+p {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    color: var(--light-text-color);
+    background: var(--primary-color);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.btn:hover {
+    background: var(--secondary-color);
+}
+
+/* Header */
+header {
+    background: var(--background-dark);
+    color: var(--light-text-color);
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: var(--primary-color) 3px solid;
+    position: sticky; /* Menu melekat di atas */
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow-light);
+}
+
+header h1 {
+    float: left;
+    margin: 0;
+    font-family: 'Pacifico', cursive;
+    color: var(--light-text-color);
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+header ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header li {
+    display: inline;
+    padding: 0 15px;
+}
+
+header a {
+    color: var(--light-text-color);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+header a:hover {
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+#hero {
+    min-height: 500px;
+    background: url('[source.unsplash.com](https://source.unsplash.com/random/1600x900/?cute-cats)') no-repeat center center/cover;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--light-text-color);
+    position: relative;
+    padding: 50px 0;
+}
+
+#hero::before { /* Untuk overlay gelap */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+#hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+#hero h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    color: var(--accent-color);
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+}
+
+#hero p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    color: var(--light-text-color);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+}
+
+/* Section Umum */
+section {
+    padding: 60px 0;
+    margin-bottom: 20px;
+}
+
+#about {
+    background: var(--card-background);
+    box-shadow: var(--shadow-light);
+    border-radius: var(--border-radius);
+    margin-top: -50px; /* Sedikit bertindih dengan hero */
+    position: relative;
+    z-index: 5;
+}
+
+#kucing {
+    background: var(--background-light);
+}
+
+/* Kucing Grid */
+.kucing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.kucing-card {
+    background: var(--card-background);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kucing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.kucing-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.kucing-card h4 {
+    font-family: 'Quicksand', sans-serif;
+    color: var(--secondary-color);
+    margin: 20px 0 10px;
+    font-size: 1.5em;
+}
+
+.kucing-card p {
+    font-size: 0.95em;
+    color: #555;
+    margin: 5px 0;
+    padding: 0 15px;
+    text-align: center;
+}
+
+.kucing-card .price {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin: 15px 0;
+}
+
+.kucing-card .btn {
+    margin-top: 15px;
+}
+
+/* Contact Form */
+#contact {
+    background: var(--secondary-color);
+    color: var(--light-text-color);
+    padding: 60px 0;
+}
+
+#contact h3 {
+    color: var(--accent-color);
+}
+
+#contact p {
+    margin-bottom: 30px;
+    color: var(--light-text-color);
+}
+
+#contact form {
+    max-width: 600px;
+    margin: auto;
+    background: var(--card-background);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1em;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#contact .btn {
+    width: 100%;
+    
+    padding: 12px;
+    font-size: 1.1em;
+}
+
+/* Footer */
+footer {
+    background: var(--primary-color);
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Media Queries untuk Responsif */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+
+    header h1, header nav {
+        float: none;
+        text-align: center;
+    }
+
+    header nav ul {
+        padding-top: 10px;
+    }
+
+    header li {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    #hero h2 {
+        font-size: 2.5em;
+    }
+
+    #hero p {
+        font-size: 1.2em;
+    }
+
+    .kucing-grid {
+        grid-template-columns: 1fr; /* Satu kolum sahaja untuk mobile */
+    }
+}

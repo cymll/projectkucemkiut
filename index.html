@@ -1,11 +1,104 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ms">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Kucem Kiut - Kedai Kucing Paling Comel!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap)" rel="stylesheet">
 </head>
 <body>
-    
+    <header>
+        <div class="container">
+            <h1>Kucem Kiut</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Utama</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#kucing">Kucing Kami</a></li>
+                    <li><a href="#contact">Hubungi Kami</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Temui Sahabat Berbulu Idaman Anda!</h2>
+            <p>Jual beli kucing peliharaan yang sihat, comel, dan penuh kasih sayang.</p>
+            <a href="#kucing" class="btn">Lihat Kucing Kami</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h3>Tentang Kucem Kiut</h3>
+            <p>Kami di Kucem Kiut berdedikasi mencari rumah baharu yang penyayang untuk setiap kucing. Setiap kucing kami dijaga dengan baik, disayangi, dan sihat. Kami percaya setiap rumah memerlukan sentuhan manja daripada kucing yang comel!</p>
+            <p>Dengan pengalaman bertahun-tahun dalam pembiakan dan penjagaan kucing, kami memastikan anda mendapat sahabat berbulu yang terbaik.</p>
+        </div>
+    </section>
+
+    <section id="kucing">
+        <div class="container">
+            <h3>Kucing-Kucing Kiut Kami</h3>
+            <div class="kucing-grid">
+                <!-- Contoh Kucing 1 -->
+                <div class="kucing-card">
+                    <img src="[via.placeholder.com](https://via.placeholder.com/300x200?text=Kucing+Comel+1)" alt="Kucing Comel 1">
+                    <h4>Si Putih Gebu</h4>
+                    <p>Baka: Parsi | Umur: 6 bulan | Jantina: Betina</p>
+                    <p class="price">RM 1,200</p>
+                    <button class="btn add-to-cart">Maklumat Lanjut</button>
+                </div>
+                <!-- Contoh Kucing 2 -->
+                <div class="kucing-card">
+                    <img src="[via.placeholder.com](https://via.placeholder.com/300x200?text=Kucing+Comel+2)" alt="Kucing Comel 2">
+                    <h4>Si Belang Manja</h4>
+                    <p>Baka: Maine Coon | Umur: 8 bulan | Jantina: Jantan</p>
+                    <p class="price">RM 1,800</p>
+                    <button class="btn add-to-cart">Maklumat Lanjut</button>
+                </div>
+                <!-- Contoh Kucing 3 -->
+                <div class="kucing-card">
+                    <img src="[via.placeholder.com](https://via.placeholder.com/300x200?text=Kucing+Comel+3)" alt="Kucing Comel 3">
+                    <h4>Si Coklat Berhati Emas</h4>
+                    <p>Baka: British Shorthair | Umur: 5 bulan | Jantina: Betina</p>
+                    <p class="price">RM 1,500</p>
+                    <button class="btn add-to-cart">Maklumat Lanjut</button>
+                </div>
+                <!-- Awak boleh tambah lagi kad kucing di sini -->
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h3>Hubungi Kucem Kiut</h3>
+            <p>Ada soalan? Ingin tahu lebih lanjut tentang kucing-kucing kami? Sila hubungi kami!</p>
+            <form>
+                <div class="form-group">
+                    <label for="name">Nama:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mel:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mesej:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Hantar Mesej</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Kucem Kiut. Hak Cipta Terpelihara.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
